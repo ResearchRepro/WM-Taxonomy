@@ -1,0 +1,386 @@
+└─ ROOT | All connected terms | 4998 terms | 203632 overlapping documents
+   ├─ W01 | crushing / waste recovery device | 1181 terms | 155772 overlapping documents
+   │  ├─ W01.1 | sliding / fixing | 240 terms | 72437 overlapping documents
+   │  │  ├─ W01.1.1 | rods / shafts | 51 terms | 18311 overlapping documents
+   │  │  │  ├─ W01.1.1.1 | plates / sides | 27 terms | 11652 overlapping documents
+   │  │  │  ├─ W01.1.1.2 | rods / ends | 13 terms | 4709 overlapping documents
+   │  │  │  └─ W01.1.1.R | Residual / unclassified terms | 11 terms | 4780 overlapping documents
+   │  │  ├─ W01.1.2 | transverse / vertical | 21 terms | 10449 overlapping documents
+   │  │  ├─ W01.1.3 | sliding / rail | 21 terms | 7961 overlapping documents
+   │  │  ├─ W01.1.4 | connecting / piece | 20 terms | 11210 overlapping documents
+   │  │  ├─ W01.1.5 | movable / moving | 18 terms | 10699 overlapping documents
+   │  │  ├─ W01.1.6 | clamping / clamping groove | 16 terms | 9816 overlapping documents
+   │  │  ├─ W01.1.7 | mounting / mounted | 16 terms | 14608 overlapping documents
+   │  │  ├─ W01.1.8 | sliding grooves / grooves | 11 terms | 5408 overlapping documents
+   │  │  ├─ W01.1.9 | fixing / block | 10 terms | 7898 overlapping documents
+   │  │  ├─ W01.1.10 | supporting / supporting legs | 10 terms | 7651 overlapping documents
+   │  │  ├─ W01.1.11 | limiting / limiting block | 9 terms | 3124 overlapping documents
+   │  │  └─ W01.1.R | Residual / unclassified terms | 37 terms | 20931 overlapping documents
+   │  ├─ W01.2 | cutting / machine | 176 terms | 54667 overlapping documents
+   │  │  ├─ W01.2.1 | film / tape | 31 terms | 11556 overlapping documents
+   │  │  ├─ W01.2.2 | cutting / cutting device | 30 terms | 12470 overlapping documents
+   │  │  │  ├─ W01.2.2.1 | cutting / laser | 15 terms | 6477 overlapping documents
+   │  │  │  ├─ W01.2.2.2 | knife / cutter | 11 terms | 5570 overlapping documents
+   │  │  │  └─ W01.2.2.R | Residual / unclassified terms | 4 terms | 1938 overlapping documents
+   │  │  ├─ W01.2.3 | collecting / waste collecting | 25 terms | 13331 overlapping documents
+   │  │  ├─ W01.2.4 | numerical control / numerical | 24 terms | 8593 overlapping documents
+   │  │  ├─ W01.2.5 | die / punching | 22 terms | 7923 overlapping documents
+   │  │  ├─ W01.2.6 | waste recovery function / recovery function | 16 terms | 9114 overlapping documents
+   │  │  ├─ W01.2.7 | die-cutting / machine | 12 terms | 8808 overlapping documents
+   │  │  └─ W01.2.R | Residual / unclassified terms | 16 terms | 4791 overlapping documents
+   │  ├─ W01.3 | sorting / conveying | 148 terms | 59991 overlapping documents
+   │  │  ├─ W01.3.1 | port / discharging | 25 terms | 13674 overlapping documents
+   │  │  ├─ W01.3.2 | conveying / belt | 23 terms | 13932 overlapping documents
+   │  │  ├─ W01.3.3 | mechanism / lifting | 21 terms | 13635 overlapping documents
+   │  │  ├─ W01.3.4 | sorting / waste sorting | 16 terms | 5237 overlapping documents
+   │  │  ├─ W01.3.5 | arm / mechanical | 15 terms | 5682 overlapping documents
+   │  │  ├─ W01.3.6 | feeding / hopper | 14 terms | 11468 overlapping documents
+   │  │  ├─ W01.3.7 | bin / recycling bin | 9 terms | 5641 overlapping documents
+   │  │  └─ W01.3.R | Residual / unclassified terms | 25 terms | 12264 overlapping documents
+   │  ├─ W01.4 | crushing / construction waste | 137 terms | 46823 overlapping documents
+   │  │  ├─ W01.4.1 | crushing / smashing | 61 terms | 21728 overlapping documents
+   │  │  │  ├─ W01.4.1.1 | crushing / crushing box | 23 terms | 10747 overlapping documents
+   │  │  │  ├─ W01.4.1.2 | crushed / crusher | 11 terms | 4929 overlapping documents
+   │  │  │  ├─ W01.4.1.3 | smashing / smashing box | 11 terms | 4524 overlapping documents
+   │  │  │  ├─ W01.4.1.4 | rollers / roller | 9 terms | 6632 overlapping documents
+   │  │  │  └─ W01.4.1.R | Residual / unclassified terms | 7 terms | 3646 overlapping documents
+   │  │  ├─ W01.4.2 | construction / construction waste | 34 terms | 21100 overlapping documents
+   │  │  ├─ W01.4.3 | screening / screening device | 26 terms | 12599 overlapping documents
+   │  │  ├─ W01.4.4 | civil engineering / civil | 11 terms | 4112 overlapping documents
+   │  │  └─ W01.4.R | Residual / unclassified terms | 5 terms | 2235 overlapping documents
+   │  ├─ W01.5 | solid waste / box body | 125 terms | 76262 overlapping documents
+   │  │  ├─ W01.5.1 | outer / shell | 28 terms | 22613 overlapping documents
+   │  │  ├─ W01.5.2 | box / box body | 25 terms | 31969 overlapping documents
+   │  │  ├─ W01.5.3 | solid waste / solid | 16 terms | 14596 overlapping documents
+   │  │  ├─ W01.5.4 | end face / face | 11 terms | 7127 overlapping documents
+   │  │  ├─ W01.5.5 | device main body / device main | 10 terms | 8316 overlapping documents
+   │  │  ├─ W01.5.6 | partition / partition plate | 9 terms | 8219 overlapping documents
+   │  │  └─ W01.5.R | Residual / unclassified terms | 26 terms | 14429 overlapping documents
+   │  ├─ W01.6 | gear / shaft | 124 terms | 42800 overlapping documents
+   │  │  ├─ W01.6.1 | stirring / stirring shaft | 17 terms | 7886 overlapping documents
+   │  │  ├─ W01.6.2 | driving / wheel | 15 terms | 9313 overlapping documents
+   │  │  ├─ W01.6.3 | drives / rotate | 13 terms | 4401 overlapping documents
+   │  │  ├─ W01.6.4 | rotating / shaft | 13 terms | 11406 overlapping documents
+   │  │  ├─ W01.6.5 | lead screw / screw | 12 terms | 5511 overlapping documents
+   │  │  ├─ W01.6.6 | gear / bevel | 11 terms | 4406 overlapping documents
+   │  │  ├─ W01.6.7 | speed reducer / reducer | 11 terms | 4423 overlapping documents
+   │  │  ├─ W01.6.8 | rod / connecting rod | 8 terms | 5795 overlapping documents
+   │  │  ├─ W01.6.9 | transmission / transmission shaft | 8 terms | 3477 overlapping documents
+   │  │  └─ W01.6.R | Residual / unclassified terms | 16 terms | 5304 overlapping documents
+   │  ├─ W01.7 | push / pressing | 58 terms | 21971 overlapping documents
+   │  ├─ W01.8 | waste recovery / recovery device | 42 terms | 20354 overlapping documents
+   │  ├─ W01.9 | barrel / sealing | 41 terms | 20124 overlapping documents
+   │  ├─ W01.10 | cleaning / assembly | 38 terms | 18277 overlapping documents
+   │  │  ├─ W01.10.1 | adjusting / angle | 12 terms | 4678 overlapping documents
+   │  │  ├─ W01.10.2 | cleaning / cleaning device | 12 terms | 5918 overlapping documents
+   │  │  ├─ W01.10.3 | assembly / conveying assembly | 10 terms | 7174 overlapping documents
+   │  │  └─ W01.10.R | Residual / unclassified terms | 4 terms | 1846 overlapping documents
+   │  ├─ W01.11 | direction / intervals | 26 terms | 6146 overlapping documents
+   │  ├─ W01.12 | guide plate / guide | 14 terms | 5484 overlapping documents
+   │  └─ W01.R | Residual / unclassified terms | 12 terms | 3907 overlapping documents
+   ├─ W02 | preparation method / preparation | 1174 terms | 147879 overlapping documents
+   │  ├─ W02.1 | preparation method / preparation | 338 terms | 80701 overlapping documents
+   │  │  ├─ W02.1.1 | preparation / preparation method | 113 terms | 44011 overlapping documents
+   │  │  │  ├─ W02.1.1.1 | preparation / preparation method | 32 terms | 17516 overlapping documents
+   │  │  │  ├─ W02.1.1.2 | composite / material | 23 terms | 17217 overlapping documents
+   │  │  │  ├─ W02.1.1.3 | application / important | 20 terms | 7721 overlapping documents
+   │  │  │  ├─ W02.1.1.4 | preparing / deg | 17 terms | 9566 overlapping documents
+   │  │  │  ├─ W02.1.1.5 | modified / modification | 16 terms | 6186 overlapping documents
+   │  │  │  └─ W02.1.1.R | Residual / unclassified terms | 5 terms | 1464 overlapping documents
+   │  │  ├─ W02.1.2 | slag / blast furnace | 35 terms | 16425 overlapping documents
+   │  │  ├─ W02.1.3 | resistance / corrosion | 34 terms | 9822 overlapping documents
+   │  │  │  ├─ W02.1.3.1 | coating / coated | 13 terms | 4238 overlapping documents
+   │  │  │  ├─ W02.1.3.2 | resistance / corrosion resistance | 9 terms | 3142 overlapping documents
+   │  │  │  ├─ W02.1.3.3 | cao / fe | 8 terms | 2003 overlapping documents
+   │  │  │  └─ W02.1.3.R | Residual / unclassified terms | 4 terms | 1161 overlapping documents
+   │  │  ├─ W02.1.4 | raw / brick | 33 terms | 14011 overlapping documents
+   │  │  ├─ W02.1.5 | cement / portland | 32 terms | 9801 overlapping documents
+   │  │  │  ├─ W02.1.5.1 | portland / cement | 18 terms | 6693 overlapping documents
+   │  │  │  ├─ W02.1.5.2 | compressive strength / strength | 9 terms | 2663 overlapping documents
+   │  │  │  └─ W02.1.5.R | Residual / unclassified terms | 5 terms | 1594 overlapping documents
+   │  │  ├─ W02.1.6 | mass / parts | 26 terms | 15469 overlapping documents
+   │  │  ├─ W02.1.7 | water reducing / water reducing agent | 15 terms | 8726 overlapping documents
+   │  │  ├─ W02.1.8 | foaming / foaming agent | 10 terms | 3262 overlapping documents
+   │  │  ├─ W02.1.9 | coal / coal gangue | 9 terms | 3909 overlapping documents
+   │  │  ├─ W02.1.10 | mixing / mixing device | 9 terms | 3687 overlapping documents
+   │  │  ├─ W02.1.11 | carbide / silicon | 8 terms | 2933 overlapping documents
+   │  │  └─ W02.1.R | Residual / unclassified terms | 14 terms | 5769 overlapping documents
+   │  ├─ W02.2 | plastic / manufacturing | 243 terms | 76114 overlapping documents
+   │  │  ├─ W02.2.1 | resin / composition | 52 terms | 20311 overlapping documents
+   │  │  │  ├─ W02.2.1.1 | wt / composition | 20 terms | 9622 overlapping documents
+   │  │  │  ├─ W02.2.1.2 | resin / synthetic | 19 terms | 7330 overlapping documents
+   │  │  │  └─ W02.2.1.R | Residual / unclassified terms | 13 terms | 5730 overlapping documents
+   │  │  ├─ W02.2.2 | products / gases | 49 terms | 18471 overlapping documents
+   │  │  │  ├─ W02.2.2.1 | converting / conversion | 18 terms | 6384 overlapping documents
+   │  │  │  ├─ W02.2.2.2 | fraction / resulting | 11 terms | 3497 overlapping documents
+   │  │  │  ├─ W02.2.2.3 | stream / streams | 10 terms | 4289 overlapping documents
+   │  │  │  └─ W02.2.2.R | Residual / unclassified terms | 10 terms | 7359 overlapping documents
+   │  │  ├─ W02.2.3 | manufacturing / using | 27 terms | 21127 overlapping documents
+   │  │  │  ├─ W02.2.3.1 | using / producing | 13 terms | 16070 overlapping documents
+   │  │  │  ├─ W02.2.3.2 | manufacturing / manufacturing method | 9 terms | 4936 overlapping documents
+   │  │  │  └─ W02.2.3.R | Residual / unclassified terms | 5 terms | 1996 overlapping documents
+   │  │  ├─ W02.2.4 | tbl / dwg | 25 terms | 7238 overlapping documents
+   │  │  │  ├─ W02.2.4.1 | dwg / cl | 10 terms | 1985 overlapping documents
+   │  │  │  ├─ W02.2.4.2 | tbl / involves | 9 terms | 3426 overlapping documents
+   │  │  │  └─ W02.2.4.R | Residual / unclassified terms | 6 terms | 2323 overlapping documents
+   │  │  ├─ W02.2.5 | plastic / plastic waste | 21 terms | 11342 overlapping documents
+   │  │  ├─ W02.2.6 | waste residue / waste residues | 16 terms | 12232 overlapping documents
+   │  │  ├─ W02.2.7 | fiber reinforced plastic / reinforced plastic | 14 terms | 5101 overlapping documents
+   │  │  ├─ W02.2.8 | jpo / ncipi | 12 terms | 3045 overlapping documents
+   │  │  ├─ W02.2.9 | oil / oily | 11 terms | 5831 overlapping documents
+   │  │  ├─ W02.2.10 | calorific / fuel | 8 terms | 5192 overlapping documents
+   │  │  └─ W02.2.11 | chemical / industry | 8 terms | 4241 overlapping documents
+   │  ├─ W02.3 | acid / salt | 223 terms | 55049 overlapping documents
+   │  │  ├─ W02.3.1 | leaching / copper | 46 terms | 15496 overlapping documents
+   │  │  ├─ W02.3.2 | solution / obtain | 42 terms | 18889 overlapping documents
+   │  │  │  ├─ W02.3.2.1 | obtain / solution | 21 terms | 12738 overlapping documents
+   │  │  │  ├─ W02.3.2.2 | aqueous / aqueous solution | 10 terms | 3865 overlapping documents
+   │  │  │  ├─ W02.3.2.3 | ph / ph value | 9 terms | 3896 overlapping documents
+   │  │  │  └─ W02.3.2.R | Residual / unclassified terms | 2 terms | 659 overlapping documents
+   │  │  ├─ W02.3.3 | salt / waste salt | 29 terms | 10481 overlapping documents
+   │  │  │  ├─ W02.3.3.1 | waste salt / salt | 12 terms | 5483 overlapping documents
+   │  │  │  ├─ W02.3.3.2 | mother liquor / mother | 10 terms | 3924 overlapping documents
+   │  │  │  └─ W02.3.3.R | Residual / unclassified terms | 7 terms | 2164 overlapping documents
+   │  │  ├─ W02.3.4 | sodium / calcium | 29 terms | 9414 overlapping documents
+   │  │  │  ├─ W02.3.4.1 | sodium / chloride | 15 terms | 6206 overlapping documents
+   │  │  │  ├─ W02.3.4.2 | calcium / hydroxide | 12 terms | 4344 overlapping documents
+   │  │  │  └─ W02.3.4.R | Residual / unclassified terms | 2 terms | 677 overlapping documents
+   │  │  ├─ W02.3.5 | aluminum / oxide | 26 terms | 10546 overlapping documents
+   │  │  ├─ W02.3.6 | heavy / heavy metal | 24 terms | 11814 overlapping documents
+   │  │  ├─ W02.3.7 | acid / sulfuric acid | 22 terms | 7768 overlapping documents
+   │  │  └─ W02.3.R | Residual / unclassified terms | 5 terms | 1639 overlapping documents
+   │  ├─ W02.4 | reaction / dioxide | 158 terms | 48078 overlapping documents
+   │  │  ├─ W02.4.1 | synthesis / solvent | 17 terms | 6363 overlapping documents
+   │  │  ├─ W02.4.2 | production / production method | 16 terms | 8035 overlapping documents
+   │  │  ├─ W02.4.3 | catalyst / oxidizing | 15 terms | 8881 overlapping documents
+   │  │  ├─ W02.4.4 | dioxide / carbon dioxide | 14 terms | 4499 overlapping documents
+   │  │  ├─ W02.4.5 | application prospect / prospect | 13 terms | 2548 overlapping documents
+   │  │  ├─ W02.4.6 | glycol / ethylene | 12 terms | 3153 overlapping documents
+   │  │  ├─ W02.4.7 | reduction / waste reduction | 12 terms | 4141 overlapping documents
+   │  │  ├─ W02.4.8 | carbonization / carbonization furnace | 9 terms | 3396 overlapping documents
+   │  │  ├─ W02.4.9 | distillation / dry | 8 terms | 4342 overlapping documents
+   │  │  ├─ W02.4.10 | reaction kettle / kettle | 8 terms | 6395 overlapping documents
+   │  │  └─ W02.4.R | Residual / unclassified terms | 34 terms | 11584 overlapping documents
+   │  ├─ W02.5 | aggregate / waste recycled | 74 terms | 24075 overlapping documents
+   │  │  ├─ W02.5.1 | particle / particle size | 20 terms | 8153 overlapping documents
+   │  │  ├─ W02.5.2 | aerated / aerated concrete | 13 terms | 5382 overlapping documents
+   │  │  ├─ W02.5.3 | waste recycled / recycled aggregate | 11 terms | 4262 overlapping documents
+   │  │  ├─ W02.5.4 | pavement / permeable | 11 terms | 3379 overlapping documents
+   │  │  ├─ W02.5.5 | natural / natural gas | 8 terms | 4345 overlapping documents
+   │  │  └─ W02.5.R | Residual / unclassified terms | 11 terms | 4010 overlapping documents
+   │  ├─ W02.6 | benefits / social benefits | 59 terms | 10106 overlapping documents
+   │  │  ├─ W02.6.1 | greatly / treatment cost | 16 terms | 2833 overlapping documents
+   │  │  ├─ W02.6.2 | benefits / social benefits | 12 terms | 2304 overlapping documents
+   │  │  ├─ W02.6.3 | pollution caused / environmental pollution caused | 9 terms | 1689 overlapping documents
+   │  │  ├─ W02.6.4 | reduces / improves | 8 terms | 1948 overlapping documents
+   │  │  └─ W02.6.R | Residual / unclassified terms | 14 terms | 2085 overlapping documents
+   │  ├─ W02.7 | electrode / lithium | 44 terms | 14216 overlapping documents
+   │  │  ├─ W02.7.1 | anode / cathode | 14 terms | 4652 overlapping documents
+   │  │  ├─ W02.7.2 | lithium / battery | 12 terms | 3876 overlapping documents
+   │  │  ├─ W02.7.3 | electrode / positive electrode | 9 terms | 2996 overlapping documents
+   │  │  └─ W02.7.R | Residual / unclassified terms | 9 terms | 4767 overlapping documents
+   │  ├─ W02.8 | insulation / sound insulation | 13 terms | 4069 overlapping documents
+   │  ├─ W02.9 | steel / reinforcing steel | 11 terms | 4743 overlapping documents
+   │  └─ W02.R | Residual / unclassified terms | 11 terms | 2030 overlapping documents
+   ├─ W03 | food / food waste | 742 terms | 137124 overlapping documents
+   │  ├─ W03.1 | collection / waste collection | 170 terms | 54165 overlapping documents
+   │  │  ├─ W03.1.1 | container / opening | 118 terms | 39686 overlapping documents
+   │  │  │  ├─ W03.1.1.1 | member / members | 30 terms | 9815 overlapping documents
+   │  │  │  ├─ W03.1.1.2 | configured / receive | 27 terms | 9148 overlapping documents
+   │  │  │  ├─ W03.1.1.3 | container / containers | 23 terms | 10147 overlapping documents
+   │  │  │  ├─ W03.1.1.4 | space / having | 19 terms | 11370 overlapping documents
+   │  │  │  └─ W03.1.1.5 | door / opening | 19 terms | 10809 overlapping documents
+   │  │  ├─ W03.1.2 | bag / pet | 32 terms | 12774 overlapping documents
+   │  │  │  ├─ W03.1.2.1 | toilet / bowl | 11 terms | 4209 overlapping documents
+   │  │  │  ├─ W03.1.2.2 | pet waste / pet | 10 terms | 4816 overlapping documents
+   │  │  │  ├─ W03.1.2.3 | bag / breaking | 9 terms | 4234 overlapping documents
+   │  │  │  └─ W03.1.2.R | Residual / unclassified terms | 2 terms | 610 overlapping documents
+   │  │  ├─ W03.1.3 | collection / waste collection | 17 terms | 9119 overlapping documents
+   │  │  └─ W03.1.R | Residual / unclassified terms | 3 terms | 2348 overlapping documents
+   │  ├─ W03.2 | equipped / rubbish | 136 terms | 32643 overlapping documents
+   │  │  ├─ W03.2.1 | equipped / pad | 46 terms | 14941 overlapping documents
+   │  │  │  ├─ W03.2.1.1 | equipped / pivot | 36 terms | 12405 overlapping documents
+   │  │  │  ├─ W03.2.1.2 | pad / backup | 8 terms | 2913 overlapping documents
+   │  │  │  └─ W03.2.1.R | Residual / unclassified terms | 2 terms | 571 overlapping documents
+   │  │  ├─ W03.2.2 | export / entry | 19 terms | 5732 overlapping documents
+   │  │  ├─ W03.2.3 | discharge gate / conveyer | 12 terms | 4106 overlapping documents
+   │  │  ├─ W03.2.4 | domestic / domestic waste | 11 terms | 5784 overlapping documents
+   │  │  ├─ W03.2.5 | intake / intake pipe | 10 terms | 3050 overlapping documents
+   │  │  ├─ W03.2.6 | dish / pan | 10 terms | 3164 overlapping documents
+   │  │  ├─ W03.2.7 | gas's / waste gas's | 9 terms | 1985 overlapping documents
+   │  │  └─ W03.2.R | Residual / unclassified terms | 19 terms | 5285 overlapping documents
+   │  ├─ W03.3 | food / food waste | 99 terms | 42684 overlapping documents
+   │  │  ├─ W03.3.1 | food / food waste | 32 terms | 17788 overlapping documents
+   │  │  ├─ W03.3.2 | unit / treatment unit | 18 terms | 10139 overlapping documents
+   │  │  ├─ W03.3.3 | drying / drying device | 13 terms | 5895 overlapping documents
+   │  │  ├─ W03.3.4 | treatment apparatus / waste treatment apparatus | 12 terms | 13088 overlapping documents
+   │  │  └─ W03.3.R | Residual / unclassified terms | 24 terms | 8060 overlapping documents
+   │  ├─ W03.4 | landfill / waste landfill | 75 terms | 25825 overlapping documents
+   │  │  ├─ W03.4.1 | layer / construction method | 23 terms | 12557 overlapping documents
+   │  │  ├─ W03.4.2 | waste disposal plant / sheet | 19 terms | 6005 overlapping documents
+   │  │  ├─ W03.4.3 | disposal site / site | 16 terms | 5757 overlapping documents
+   │  │  ├─ W03.4.4 | landfill / waste landfill | 13 terms | 4133 overlapping documents
+   │  │  └─ W03.4.R | Residual / unclassified terms | 4 terms | 1894 overlapping documents
+   │  ├─ W03.5 | medical / medical waste | 52 terms | 17419 overlapping documents
+   │  │  ├─ W03.5.1 | medical waste / medical | 14 terms | 7007 overlapping documents
+   │  │  ├─ W03.5.2 | disinfection / sterilization | 13 terms | 4511 overlapping documents
+   │  │  ├─ W03.5.3 | needle / sharp | 10 terms | 2499 overlapping documents
+   │  │  ├─ W03.5.4 | operating room / nursing | 10 terms | 5436 overlapping documents
+   │  │  └─ W03.5.R | Residual / unclassified terms | 5 terms | 1841 overlapping documents
+   │  ├─ W03.6 | kitchen / kitchen waste | 51 terms | 24644 overlapping documents
+   │  │  ├─ W03.6.1 | separation / solid-liquid | 24 terms | 10345 overlapping documents
+   │  │  ├─ W03.6.2 | kitchen / kitchen waste | 22 terms | 15574 overlapping documents
+   │  │  └─ W03.6.R | Residual / unclassified terms | 5 terms | 1347 overlapping documents
+   │  ├─ W03.7 | waste disposal / disposal | 35 terms | 15118 overlapping documents
+   │  │  ├─ W03.7.1 | design / included | 15 terms | 5176 overlapping documents
+   │  │  ├─ W03.7.2 | waste disposal / disposal | 10 terms | 7179 overlapping documents
+   │  │  ├─ W03.7.3 | facility / treatment facility | 8 terms | 3530 overlapping documents
+   │  │  └─ W03.7.R | Residual / unclassified terms | 2 terms | 337 overlapping documents
+   │  ├─ W03.8 | vehicle / transfer | 31 terms | 11875 overlapping documents
+   │  │  ├─ W03.8.1 | transport / loading | 15 terms | 5992 overlapping documents
+   │  │  ├─ W03.8.2 | vehicle / collection vehicle | 11 terms | 4300 overlapping documents
+   │  │  └─ W03.8.R | Residual / unclassified terms | 5 terms | 2860 overlapping documents
+   │  ├─ W03.9 | disposer / waste disposer | 24 terms | 8200 overlapping documents
+   │  ├─ W03.10 | smell / peculiar smell | 23 terms | 8001 overlapping documents
+   │  ├─ W03.11 | waste processing / processing device | 17 terms | 8452 overlapping documents
+   │  ├─ W03.12 | non-woven fabric / non-woven | 8 terms | 1815 overlapping documents
+   │  └─ W03.R | Residual / unclassified terms | 21 terms | 7380 overlapping documents
+   ├─ W04 | heat / incineration | 538 terms | 119341 overlapping documents
+   │  ├─ W04.1 | heat / waste heat | 146 terms | 45429 overlapping documents
+   │  │  ├─ W04.1.1 | heat energy / energy | 19 terms | 6625 overlapping documents
+   │  │  ├─ W04.1.2 | heat pump / source | 15 terms | 6664 overlapping documents
+   │  │  ├─ W04.1.3 | vapor / condensed | 15 terms | 5757 overlapping documents
+   │  │  ├─ W04.1.4 | heating / conduction | 14 terms | 6889 overlapping documents
+   │  │  ├─ W04.1.5 | air conditioner / conditioner | 12 terms | 3426 overlapping documents
+   │  │  ├─ W04.1.6 | hot / hot water | 12 terms | 6513 overlapping documents
+   │  │  ├─ W04.1.7 | cooling / heat dissipation | 11 terms | 4988 overlapping documents
+   │  │  ├─ W04.1.8 | heat / heat transfer | 10 terms | 9418 overlapping documents
+   │  │  ├─ W04.1.9 | exchanger / heat exchanger | 8 terms | 5862 overlapping documents
+   │  │  ├─ W04.1.10 | waste heat recovery / heat recovery | 8 terms | 4182 overlapping documents
+   │  │  └─ W04.1.R | Residual / unclassified terms | 22 terms | 9072 overlapping documents
+   │  ├─ W04.2 | furnace / combustion | 112 terms | 42566 overlapping documents
+   │  │  ├─ W04.2.1 | combustion / combustion furnace | 22 terms | 10597 overlapping documents
+   │  │  ├─ W04.2.2 | plasma / melting | 13 terms | 8440 overlapping documents
+   │  │  ├─ W04.2.3 | incinerator / incinerator body | 13 terms | 7729 overlapping documents
+   │  │  ├─ W04.2.4 | secondary combustion / secondary combustion chamber | 12 terms | 10152 overlapping documents
+   │  │  ├─ W04.2.5 | pyrolysis / pyrolyzing | 11 terms | 4083 overlapping documents
+   │  │  ├─ W04.2.6 | gasification / combustible | 10 terms | 3422 overlapping documents
+   │  │  ├─ W04.2.7 | furnace / furnace body | 8 terms | 7203 overlapping documents
+   │  │  └─ W04.2.R | Residual / unclassified terms | 23 terms | 9862 overlapping documents
+   │  ├─ W04.3 | hazardous waste / hazardous | 55 terms | 25829 overlapping documents
+   │  ├─ W04.4 | incineration power / waste incineration power | 51 terms | 23873 overlapping documents
+   │  │  ├─ W04.4.1 | power generation / generation | 26 terms | 13119 overlapping documents
+   │  │  ├─ W04.4.2 | steam / superheated | 12 terms | 7621 overlapping documents
+   │  │  ├─ W04.4.3 | incineration power / waste incineration power | 11 terms | 6308 overlapping documents
+   │  │  └─ W04.4.R | Residual / unclassified terms | 2 terms | 483 overlapping documents
+   │  ├─ W04.5 | fly ash / incineration fly | 50 terms | 21052 overlapping documents
+   │  │  ├─ W04.5.1 | incineration / waste incineration | 18 terms | 9573 overlapping documents
+   │  │  ├─ W04.5.2 | fly ash / fly | 17 terms | 9564 overlapping documents
+   │  │  ├─ W04.5.3 | household / household garbage | 8 terms | 2654 overlapping documents
+   │  │  └─ W04.5.R | Residual / unclassified terms | 7 terms | 2943 overlapping documents
+   │  ├─ W04.6 | supply / valve | 37 terms | 17345 overlapping documents
+   │  ├─ W04.7 | boiler / waste heat boiler | 22 terms | 4985 overlapping documents
+   │  ├─ W04.8 | heat accumulating type / heat accumulating | 19 terms | 7671 overlapping documents
+   │  ├─ W04.9 | radioactive / radioactive waste | 15 terms | 5325 overlapping documents
+   │  ├─ W04.10 | internal combustion engine / engine | 14 terms | 4605 overlapping documents
+   │  ├─ W04.11 | fluidized bed / fluidized | 11 terms | 4564 overlapping documents
+   │  └─ W04.R | Residual / unclassified terms | 6 terms | 2032 overlapping documents
+   ├─ W05 | fermentation / organic | 468 terms | 101679 overlapping documents
+   │  ├─ W05.1 | waste water / sludge | 157 terms | 58133 overlapping documents
+   │  │  ├─ W05.1.1 | organic waste water / biological treatment | 23 terms | 10627 overlapping documents
+   │  │  ├─ W05.1.2 | sedimentation / pond | 20 terms | 9742 overlapping documents
+   │  │  ├─ W05.1.3 | biochemical / biochemical treatment | 17 terms | 8318 overlapping documents
+   │  │  ├─ W05.1.4 | osmosis / reverse osmosis | 16 terms | 5794 overlapping documents
+   │  │  ├─ W05.1.5 | sludge / excess sludge | 12 terms | 7515 overlapping documents
+   │  │  ├─ W05.1.6 | tank / settling | 12 terms | 11037 overlapping documents
+   │  │  ├─ W05.1.7 | treating / treating organic | 12 terms | 8832 overlapping documents
+   │  │  ├─ W05.1.8 | flocculating / flocculating agent | 9 terms | 2726 overlapping documents
+   │  │  └─ W05.1.R | Residual / unclassified terms | 36 terms | 20179 overlapping documents
+   │  ├─ W05.2 | fertilizer / soil | 139 terms | 32434 overlapping documents
+   │  │  ├─ W05.2.1 | cultivation / vegetable | 35 terms | 10663 overlapping documents
+   │  │  │  ├─ W05.2.1.1 | cultivation / vegetable | 18 terms | 6374 overlapping documents
+   │  │  │  ├─ W05.2.1.2 | bran / mushroom | 10 terms | 2949 overlapping documents
+   │  │  │  └─ W05.2.1.R | Residual / unclassified terms | 7 terms | 2467 overlapping documents
+   │  │  ├─ W05.2.2 | fertilizer / organic fertilizer | 28 terms | 8715 overlapping documents
+   │  │  ├─ W05.2.3 | sustainable development / sustainable | 15 terms | 4233 overlapping documents
+   │  │  ├─ W05.2.4 | animal / livestock | 15 terms | 4427 overlapping documents
+   │  │  ├─ W05.2.5 | illucens / hermetia | 14 terms | 4991 overlapping documents
+   │  │  ├─ W05.2.6 | soil / remediation | 14 terms | 5748 overlapping documents
+   │  │  ├─ W05.2.7 | agricultural / forestry | 10 terms | 3753 overlapping documents
+   │  │  └─ W05.2.8 | garden / garden waste | 8 terms | 1919 overlapping documents
+   │  ├─ W05.3 | fermentation / anaerobic | 91 terms | 35410 overlapping documents
+   │  │  ├─ W05.3.1 | organic / organic waste | 23 terms | 17569 overlapping documents
+   │  │  ├─ W05.3.2 | anaerobic / digestion | 22 terms | 10635 overlapping documents
+   │  │  ├─ W05.3.3 | fermentation / waste fermentation | 17 terms | 7778 overlapping documents
+   │  │  ├─ W05.3.4 | methane fermentation / methane | 9 terms | 3695 overlapping documents
+   │  │  └─ W05.3.R | Residual / unclassified terms | 20 terms | 9274 overlapping documents
+   │  ├─ W05.4 | strain / microbial | 42 terms | 15575 overlapping documents
+   │  │  ├─ W05.4.1 | strain / degrading | 16 terms | 5734 overlapping documents
+   │  │  ├─ W05.4.2 | microorganism / decomposing | 11 terms | 6297 overlapping documents
+   │  │  ├─ W05.4.3 | microbial / microbial agent | 9 terms | 4508 overlapping documents
+   │  │  └─ W05.4.R | Residual / unclassified terms | 6 terms | 2393 overlapping documents
+   │  ├─ W05.5 | waste liquid / supercritical water | 19 terms | 10817 overlapping documents
+   │  ├─ W05.6 | concentration organic / high concentration organic | 9 terms | 2961 overlapping documents
+   │  └─ W05.R | Residual / unclassified terms | 11 terms | 2804 overlapping documents
+   ├─ W06 | waste gas / organic waste gas | 447 terms | 96857 overlapping documents
+   │  ├─ W06.1 | inlet pipe / outlet pipe | 73 terms | 28800 overlapping documents
+   │  │  ├─ W06.1.1 | inlet pipe / gas inlet | 14 terms | 7778 overlapping documents
+   │  │  ├─ W06.1.2 | guide pipe / pipe | 11 terms | 6561 overlapping documents
+   │  │  ├─ W06.1.3 | pipeline / inlet pipeline | 10 terms | 5060 overlapping documents
+   │  │  ├─ W06.1.4 | branch / branch pipe | 10 terms | 3698 overlapping documents
+   │  │  ├─ W06.1.5 | water inlet / water outlet | 10 terms | 7205 overlapping documents
+   │  │  └─ W06.1.R | Residual / unclassified terms | 18 terms | 6261 overlapping documents
+   │  ├─ W06.2 | waste gas / waste gas treatment | 60 terms | 30276 overlapping documents
+   │  ├─ W06.3 | flue gas / flue | 46 terms | 13465 overlapping documents
+   │  ├─ W06.4 | tower / spraying | 44 terms | 16413 overlapping documents
+   │  │  ├─ W06.4.1 | tower / spray | 13 terms | 7962 overlapping documents
+   │  │  ├─ W06.4.2 | absorption / absorption tower | 9 terms | 3530 overlapping documents
+   │  │  ├─ W06.4.3 | spraying / spraying pipe | 9 terms | 3868 overlapping documents
+   │  │  ├─ W06.4.4 | spray gun / gun | 8 terms | 3016 overlapping documents
+   │  │  └─ W06.4.R | Residual / unclassified terms | 5 terms | 1460 overlapping documents
+   │  ├─ W06.5 | filter / filtering | 44 terms | 17493 overlapping documents
+   │  ├─ W06.6 | dust / dust removal | 42 terms | 15952 overlapping documents
+   │  ├─ W06.7 | adsorption / carbon adsorption | 32 terms | 12714 overlapping documents
+   │  │  ├─ W06.7.1 | adsorption / gas adsorption | 16 terms | 6542 overlapping documents
+   │  │  ├─ W06.7.2 | activated carbon / carbon adsorption | 13 terms | 7206 overlapping documents
+   │  │  └─ W06.7.R | Residual / unclassified terms | 3 terms | 1648 overlapping documents
+   │  ├─ W06.8 | gas purification / waste gas purification | 24 terms | 7067 overlapping documents
+   │  ├─ W06.9 | ultraviolet / purifying | 22 terms | 7605 overlapping documents
+   │  ├─ W06.10 | gas catalytic / catalytic combustion | 14 terms | 4398 overlapping documents
+   │  ├─ W06.11 | flow / dividing | 9 terms | 3398 overlapping documents
+   │  ├─ W06.12 | volatile organic / volatile | 9 terms | 2789 overlapping documents
+   │  ├─ W06.13 | zeolite rotating / sieve | 9 terms | 2983 overlapping documents
+   │  └─ W06.R | Residual / unclassified terms | 19 terms | 7103 overlapping documents
+   ├─ W07 | data / control | 376 terms | 76076 overlapping documents
+   │  ├─ W07.1 | data / based | 62 terms | 18259 overlapping documents
+   │  │  ├─ W07.1.1 | data / based | 43 terms | 14991 overlapping documents
+   │  │  │  ├─ W07.1.1.1 | data / prediction | 34 terms | 10818 overlapping documents
+   │  │  │  └─ W07.1.1.2 | based / method based | 9 terms | 5451 overlapping documents
+   │  │  ├─ W07.1.2 | evaluation / index | 15 terms | 3703 overlapping documents
+   │  │  └─ W07.1.R | Residual / unclassified terms | 4 terms | 991 overlapping documents
+   │  ├─ W07.2 | information / terminal | 54 terms | 16122 overlapping documents
+   │  │  ├─ W07.2.1 | information / terminal | 45 terms | 12865 overlapping documents
+   │  │  └─ W07.2.2 | internet / things | 9 terms | 4455 overlapping documents
+   │  ├─ W07.3 | control / control method | 54 terms | 21119 overlapping documents
+   │  │  ├─ W07.3.1 | value / target | 18 terms | 7154 overlapping documents
+   │  │  ├─ W07.3.2 | time / operation | 15 terms | 5162 overlapping documents
+   │  │  ├─ W07.3.3 | control / control method | 11 terms | 6961 overlapping documents
+   │  │  └─ W07.3.4 | temperature / temperature control | 10 terms | 5520 overlapping documents
+   │  ├─ W07.4 | circuit / electronic | 34 terms | 13163 overlapping documents
+   │  ├─ W07.5 | sensor / level | 31 terms | 10362 overlapping documents
+   │  ├─ W07.6 | detection / sampling | 29 terms | 9022 overlapping documents
+   │  │  ├─ W07.6.1 | detection / gas detection | 15 terms | 4920 overlapping documents
+   │  │  ├─ W07.6.2 | sample / measuring | 12 terms | 4447 overlapping documents
+   │  │  └─ W07.6.R | Residual / unclassified terms | 2 terms | 708 overlapping documents
+   │  ├─ W07.7 | monitoring / warning | 21 terms | 5859 overlapping documents
+   │  ├─ W07.8 | cabinet / cabinet body | 15 terms | 5385 overlapping documents
+   │  ├─ W07.9 | emission / gas emission | 14 terms | 3267 overlapping documents
+   │  ├─ W07.10 | module / control module | 13 terms | 7793 overlapping documents
+   │  ├─ W07.11 | different types / types | 13 terms | 3063 overlapping documents
+   │  ├─ W07.12 | service life / service | 11 terms | 2773 overlapping documents
+   │  └─ W07.R | Residual / unclassified terms | 25 terms | 6579 overlapping documents
+   ├─ W08 | resource / resource utilization | 19 terms | 6306 overlapping documents
+   ├─ W09 | neodymium iron / neodymium iron boron | 16 terms | 2566 overlapping documents
+   ├─ W10 | google / google translate | 15 terms | 3218 overlapping documents
+   ├─ W11 | prior art / art | 12 terms | 1149 overlapping documents
+   └─ WR | Residual / unclassified terms | 10 terms | 1891 overlapping documents
